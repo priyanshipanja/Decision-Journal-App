@@ -10,7 +10,7 @@ An intelligent Android application built to help users make better choices, log 
 
 ---
 
-## 📌 Overview
+## Overview
 
 Most decision-making errors stem from cognitive biases such as **hindsight bias** (believing you knew it all along) and the **planning fallacy** (consistently underestimating how long tasks will take).
 
@@ -21,36 +21,36 @@ Most decision-making errors stem from cognitive biases such as **hindsight bias*
 
 ---
 
-## ✨ Features
+## Features
 
-- 📝 **Structured Decision Logging**:
+- **Structured Decision Logging**:
   - Decision title and categorization (Career, Finance, Personal, Health, Projects, etc.).
   - Expected satisfaction / outcome score (1–10).
   - Subjective confidence score (1–10).
   - Estimated days to complete or review.
   - **Pre-Mortem Analysis**: Formulate risk scenarios before committing to a decision.
 
-- 🔄 **Outcome Review & Calibration**:
+- **Outcome Review & Calibration**:
   - Automated review tracking with scheduled reminders via Android `WorkManager`.
   - Record actual outcome scores and actual days taken.
   - Retrospective reflection with key takeaways and lessons learned.
 
-- 📊 **Insight Engine & Analytics**:
+- **Insight Engine & Analytics**:
   - **Time Estimation Accuracy**: Calculates your ratio of $(\text{Actual Days} / \text{Estimated Days})$ per category to uncover planning fallacies.
   - **Optimism vs. Pessimism Index**: Compares predicted satisfaction against actual outcome scores.
   - **Confidence Calibration**: Analyzes whether your high-confidence decisions actually yield higher success rates or reflect overconfidence.
 
-- 🗄️ **Offline-First Persistence**:
+- **Offline-First Persistence**:
   - Built with Android Jetpack Room SQLite database with full offline capability.
   - Reactive UI updates via DAO query observation.
 
-- 🎨 **Modern Material UI**:
+- **Modern Material UI**:
   - Clean Material Design 3 theme with support for Dark Mode.
   - Seamless navigation using `BottomNavigationView` with `List`, `Add`, and `Insights` fragments.
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Layer | Technology |
 |---|---|
@@ -64,7 +64,7 @@ Most decision-making errors stem from cognitive biases such as **hindsight bias*
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 app/src/main/
@@ -93,7 +93,7 @@ app/src/main/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -120,7 +120,7 @@ app/src/main/
 
 ---
 
-## 🔬 How the Insight Engine Works
+## How the Insight Engine Works
 
 The built-in `InsightEngine` monitors decision patterns to surface feedback:
 
@@ -132,13 +132,13 @@ $$\text{Time Ratio} = \frac{\text{Actual Days}}{\text{Estimated Days}}$$
 
 ---
 
-## 👤 Author
+## Author
 
 **Priyanshi Panja**
 - GitHub: [@priyanshipanja](https://github.com/priyanshipanja)
 
 ---
 
-## 📄 License
+## License
 
 This project is developed for educational purposes under the Mobile Application Development curriculum.
